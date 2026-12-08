@@ -807,7 +807,7 @@
       background: var(--navy);
     }
 
-    /* Projects - 12-col balanced layout (2 flagship + 3 = 5) */
+    /* Projects - 12-col balanced layout (3 + 3 = 6) */
     .projects {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -845,12 +845,13 @@
     }
 
     .projecttop {
-      height: 134px;
-      padding: 22px;
+      min-height: 134px;
+      padding: 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 10px;
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
       border-bottom: 1px solid var(--line);
     }
@@ -1405,7 +1406,7 @@
             <span class="stat-label">Verified Certifications</span>
           </div>
           <div class="stat">
-            <strong>5</strong>
+            <strong>6</strong>
             <span class="stat-label">Brands Supported</span>
           </div>
           <div class="stat">
@@ -1587,7 +1588,7 @@
           <div class="eyebrow">Work Experience</div>
           <h2>Professional Experience</h2>
         </div>
-        <p>Driving digital growth across FinTech, payments, IT services, and EdTech.</p>
+        <p>Driving digital growth across FinTech, payments, eCommerce, IT services, and EdTech.</p>
       </div>
       <div class="timeline">
         <article class="job current">
@@ -1621,6 +1622,23 @@
             <li>Used GA4 and Google Search Console for campaign performance tracking, traffic analysis, and reporting.</li>
           </ul>
         </article>
+
+        <article class="job">
+          <div>
+            <h3>Rozento</h3>
+            <div class="role">eCommerce Performance Marketing Project</div>
+            <a class="date" href="https://drive.google.com/file/d/19yenXXI7Wyv-ub5f69Cxm-I6Zp-P0Kd0/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:var(--navy);border-color:rgba(30,64,175,0.22);background:var(--navy-soft)">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+              View Project Details ↗
+            </a>
+          </div>
+          <ul>
+            <li>Built and managed the rozento.in eCommerce website using Shopify.</li>
+            <li>Managed Meta Ads campaigns for product promotion and lead generation.</li>
+            <li>Worked on audience targeting, campaign optimization, and performance tracking.</li>
+            <li>Assisted in improving click-through rates and conversion performance.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -1633,7 +1651,7 @@
         <p>Explore the brands and digital platforms I've worked with.</p>
       </div>
       <div class="projects">
-        <article class="project featured-project">
+        <article class="project">
           <div class="projecttop">
             <div class="logo logo-media"><img src="assets/logos/dhaniti.png" alt="Dhaniti Fintech Solutions Private Limited"></div>
             <span class="tag">FinTech Brand</span>
@@ -1650,7 +1668,7 @@
           </div>
         </article>
 
-        <article class="project featured-project">
+        <article class="project">
           <div class="projecttop variant-teal">
             <div class="logo logo-pair"><img src="assets/logos/dhanitipay.webp" alt="DhanitiPay logo"><span>Dhaniti<span style="color:#0f766e">Pay</span></span></div>
             <span class="tag">Payments Marketing</span>
@@ -1718,6 +1736,24 @@
               <span>IT Consulting</span>
             </div>
             <a class="projectlink" href="https://sandblazedigitals.com/newlayout/" target="_blank" rel="noopener">Visit Sandblaze Digitals ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="projecttop variant-teal">
+            <div class="logo">rozento<span style="color:#0f766e">.in</span></div>
+            <span class="tag">eCommerce · Shopify</span>
+          </div>
+          <div class="projectbody">
+            <h3>Rozento: eCommerce Performance Marketing Project</h3>
+            <p>Built and managed the rozento.in Shopify eCommerce website, running Meta Ads campaigns for product promotion, audience targeting, lead generation, click-through rate optimization, and conversion performance tracking.</p>
+            <div class="chips">
+              <span>Shopify</span>
+              <span>Meta Ads</span>
+              <span>Lead Generation</span>
+              <span>CRO</span>
+            </div>
+            <a class="projectlink" href="https://drive.google.com/file/d/19yenXXI7Wyv-ub5f69Cxm-I6Zp-P0Kd0/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Project Report ↗</a>
           </div>
         </article>
       </div>
